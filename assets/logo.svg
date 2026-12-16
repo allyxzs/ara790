@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="36" fill="#3a3f3a"/>
+<rect x="62" y="18" width="116" height="128" fill="#f7f1de"/>
+<circle cx="76" cy="42" r="5" fill="#3a3f3a"/><circle cx="76" cy="78" r="5" fill="#3a3f3a"/>
+<circle cx="76" cy="114" r="5" fill="#3a3f3a"/><circle cx="164" cy="42" r="5" fill="#3a3f3a"/>
+<circle cx="164" cy="78" r="5" fill="#3a3f3a"/><circle cx="164" cy="114" r="5" fill="#3a3f3a"/>
+<text x="120" y="72" font-family="monospace" font-size="30" font-weight="bold" fill="#33302a" text-anchor="middle">790</text>
+<line x1="92" y1="88" x2="148" y2="88" stroke="#b0413e" stroke-width="4"/>
+<text x="120" y="118" font-family="monospace" font-size="17" fill="#33302a" text-anchor="middle">--help</text>
+<rect x="34" y="138" width="172" height="74" rx="16" fill="#3e4a42"/>
+<circle cx="72" cy="168" r="13" fill="#f0ead6"/><circle cx="108" cy="168" r="13" fill="#f0ead6"/>
+<circle cx="144" cy="168" r="13" fill="#f0ead6"/><circle cx="180" cy="168" r="13" fill="#b0413e"/>
+<rect x="66" y="192" width="108" height="12" rx="6" fill="#f0ead6"/>
+</svg>
