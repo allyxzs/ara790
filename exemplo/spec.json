@@ -1,0 +1,88 @@
+{
+  "nome": "fotos",
+  "descricao": "Organiza e converte fotos da família.",
+  "versao": "1.2.0",
+  "comandos": [
+    {
+      "nome": "redimensionar",
+      "ajuda": "Redimensiona uma foto mantendo a proporção.",
+      "argumentos": [
+        {
+          "nome": "entrada",
+          "tipo": "str",
+          "ajuda": "arquivo de entrada"
+        }
+      ],
+      "flags": [
+        {
+          "nome": "largura",
+          "curta": "l",
+          "tipo": "int",
+          "padrao": 800,
+          "ajuda": "largura máxima em pixels"
+        },
+        {
+          "nome": "formato",
+          "curta": "f",
+          "tipo": "opcoes",
+          "opcoes": [
+            "png",
+            "jpg",
+            "webp"
+          ],
+          "padrao": "png",
+          "ajuda": "formato de saída"
+        },
+        {
+          "nome": "forcar",
+          "tipo": "bool",
+          "ajuda": "sobrescreve a saída"
+        }
+      ]
+    },
+    {
+      "nome": "renomear",
+      "ajuda": "Renomeia fotos pelo padrão ano-mês.",
+      "argumentos": [
+        {
+          "nome": "pasta",
+          "tipo": "str",
+          "ajuda": "pasta das fotos"
+        }
+      ],
+      "flags": [
+        {
+          "nome": "prefixo",
+          "curta": "p",
+          "tipo": "str",
+          "obrigatoria": true,
+          "ajuda": "prefixo dos novos nomes"
+        },
+        {
+          "nome": "simular",
+          "curta": "s",
+          "tipo": "bool",
+          "ajuda": "só mostra o que faria"
+        }
+      ]
+    },
+    {
+      "nome": "info",
+      "ajuda": "Mostra dimensões e tamanho de uma foto.",
+      "argumentos": [
+        {
+          "nome": "arquivo",
+          "tipo": "str",
+          "ajuda": "foto a inspecionar"
+        }
+      ],
+      "flags": [
+        {
+          "nome": "json",
+          "tipo": "bool",
+          "ajuda": "saída em JSON"
+        }
+      ]
+    }
+  ]
+}
