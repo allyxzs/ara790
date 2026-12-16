@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara790
+          python -m unittest discover -s tests -v
+          ./bin/ara790 demo
+          ./bin/ara790 grafico /tmp/ara790-grafico.svg
+          diff assets/grafico.svg /tmp/ara790-grafico.svg
+          ./bin/ara790 validar exemplo/spec.json -- redimensionar praia.jpg --largura=1024 -f jpg --forcar
+          ./bin/ara790 gerar exemplo/spec.json > /dev/null
